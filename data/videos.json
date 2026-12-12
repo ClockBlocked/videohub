@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "defaults": {
+    "sourceBase": "https://pub-96789678a92c479d85e59ff13f0cd4fe.r2.dev/",
+    "videoExtension": ".mp4",
+    "posterExtension": ".jpg"
+  },
+  "videos": [
+    {
+      "id": "00032",
+      "title": "Morning Lines at the Plaza",
+      "description": "A calm start to the day: three clean lines through the plaza before the crowds arrive. Filmed one hour after sunrise.",
+      "category": "Street",
+      "tags": ["street", "lines", "morning", "plaza"],
+      "duration": 214,
+      "publishedAt": "2026-12-08",
+      "views": 18420,
+      "likes": 1420,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Warm up" },
+        { "time": 42, "title": "First line" },
+        { "time": 118, "title": "The long rail" },
+        { "time": 176, "title": "Cool down" }
+      ],
+      "author": { "name": "Plaza Sessions", "subscribers": 48200, "verified": true },
+      "featured": true,
+      "comments": [
+        { "id": "c1", "author": "Nina", "text": "That second line is so smooth.", "createdAt": "2026-12-08T18:20:00Z" },
+        { "id": "c2", "author": "Owen", "text": "The light here is perfect.", "createdAt": "2026-12-09T07:02:00Z" }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "00033",
+      "title": "How to Ollie: Clean and Consistent",
+      "description": "Foot position, timing and the pop. A short tutorial with slow motion replays for every step.",
+      "category": "Tutorial",
+      "tags": ["tutorial", "ollie", "basics", "slow motion"],
+      "duration": 486,
+      "publishedAt": "2026-12-05",
+      "views": 92310,
+      "likes": 7420,
+      "poster": null,
+      "sources": [],
+      "captions": [
+        {
+          "src": "./captions/00033.en.vtt",
+          "srclang": "en",
+          "label": "English",
+          "default": true
+        }
+      ],
+      "chapters": [
+        { "time": 0, "title": "What you need" },
+        { "time": 64, "title": "Foot position" },
+        { "time": 158, "title": "The pop" },
+        { "time": 262, "title": "Timing the slide" },
+        { "time": 355, "title": "Common mistakes" },
+        { "time": 420, "title": "Practice plan" }
+      ],
+      "author": { "name": "Deck School", "subscribers": 213000, "verified": true },
+      "featured": false,
+      "comments": [
+        { "id": "c3", "author": "Mara", "text": "The timing section fixed my ollie.", "createdAt": "2026-12-06T12:41:00Z" }
+      ],
+      "hidden": false
+    },
+    {
+      "id": "00036",
+      "title": "Bowl Session Highlights",
+      "description": "Six riders, one bowl, twenty minutes of runs. Best lines from the weekend session.",
+      "category": "Park",
+      "tags": ["park", "bowl", "highlights"],
+      "duration": 372,
+      "publishedAt": "2026-12-03",
+      "views": 41800,
+      "likes": 3980,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Intro" },
+        { "time": 36, "title": "First runs" },
+        { "time": 140, "title": "Deep end" },
+        { "time": 268, "title": "Best trick" }
+      ],
+      "author": { "name": "Bowl Union", "subscribers": 65400, "verified": false },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "3004",
+      "title": "Board Setup Walkthrough",
+      "description": "Grip, trucks, bearings and wheels. How to build a board that fits the way you ride.",
+      "category": "Gear",
+      "tags": ["gear", "setup", "trucks", "wheels"],
+      "duration": 541,
+      "publishedAt": "2026-11-29",
+      "views": 27600,
+      "likes": 2210,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Parts" },
+        { "time": 88, "title": "Grip tape" },
+        { "time": 190, "title": "Trucks" },
+        { "time": 320, "title": "Bearings and wheels" },
+        { "time": 455, "title": "First roll" }
+      ],
+      "author": { "name": "Deck School", "subscribers": 213000, "verified": true },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "3010",
+      "title": "City Cruise at Golden Hour",
+      "description": "A longboard run through the old harbour at sunset. No tricks, just smooth pavement and warm light.",
+      "category": "Longboard",
+      "tags": ["longboard", "cruise", "sunset", "city"],
+      "duration": 298,
+      "publishedAt": "2026-11-24",
+      "views": 15230,
+      "likes": 1640,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Start" },
+        { "time": 96, "title": "Harbour road" },
+        { "time": 210, "title": "Sunset" }
+      ],
+      "author": { "name": "Slow Roll Club", "subscribers": 39100, "verified": false },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "00037",
+      "title": "Community Day Recap",
+      "description": "A full day at the local park with beginners, volunteers and a lot of first tricks.",
+      "category": "Community",
+      "tags": ["community", "event", "beginners"],
+      "duration": 325,
+      "publishedAt": "2026-11-20",
+      "views": 9840,
+      "likes": 860,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Morning setup" },
+        { "time": 84, "title": "Lessons" },
+        { "time": 205, "title": "First tricks" }
+      ],
+      "author": { "name": "Bowl Union", "subscribers": 65400, "verified": false },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "00038",
+      "title": "Flatground Basics in 5 Minutes",
+      "description": "Five flatground tricks, one minute each. A fast lesson with the key details for every trick.",
+      "category": "Tutorial",
+      "tags": ["tutorial", "flatground", "basics"],
+      "duration": 302,
+      "publishedAt": "2026-11-16",
+      "views": 57100,
+      "likes": 4930,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Ollie" },
+        { "time": 62, "title": "Shove it" },
+        { "time": 124, "title": "Kickflip" },
+        { "time": 186, "title": "Pop shove it" },
+        { "time": 248, "title": "180" }
+      ],
+      "author": { "name": "Deck School", "subscribers": 213000, "verified": true },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "00039",
+      "title": "Slow Motion Kickflip Breakdown",
+      "description": "A 240 fps breakdown of the kickflip from pop to catch, with the flick shown from three angles.",
+      "category": "Tutorial",
+      "tags": ["tutorial", "kickflip", "slow motion", "analysis"],
+      "duration": 264,
+      "publishedAt": "2026-11-11",
+      "views": 34600,
+      "likes": 3120,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Angle one" },
+        { "time": 78, "title": "Angle two" },
+        { "time": 160, "title": "The catch" }
+      ],
+      "author": { "name": "Frame Study", "subscribers": 12400, "verified": false },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "00040",
+      "title": "Downhill Run: Full Speed",
+      "description": "A full downhill run from the hilltop to the valley floor, filmed with a follow camera.",
+      "category": "Longboard",
+      "tags": ["longboard", "downhill", "speed"],
+      "duration": 412,
+      "publishedAt": "2026-11-06",
+      "views": 23800,
+      "likes": 2010,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Start line" },
+        { "time": 120, "title": "The long straight" },
+        { "time": 280, "title": "Final corner" }
+      ],
+      "author": { "name": "Slow Roll Club", "subscribers": 39100, "verified": false },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "00041",
+      "title": "Deck Shapes Explained",
+      "description": "Popsicle, shaped, cruiser and long. How deck shape changes the way a board rides and flips.",
+      "category": "Gear",
+      "tags": ["gear", "decks", "shapes", "guide"],
+      "duration": 468,
+      "publishedAt": "2026-10-30",
+      "views": 19700,
+      "likes": 1580,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Popsicle" },
+        { "time": 112, "title": "Shaped decks" },
+        { "time": 232, "title": "Cruisers" },
+        { "time": 348, "title": "Longboards" }
+      ],
+      "author": { "name": "Deck School", "subscribers": 213000, "verified": true },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "00042",
+      "title": "Night Session Under the Lights",
+      "description": "Late session at the lit park. Six riders, one camera, no cuts between runs.",
+      "category": "Park",
+      "tags": ["park", "night", "session"],
+      "duration": 356,
+      "publishedAt": "2026-10-24",
+      "views": 12900,
+      "likes": 1120,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "Lights on" },
+        { "time": 96, "title": "Runs" },
+        { "time": 244, "title": "Last try" }
+      ],
+      "author": { "name": "Bowl Union", "subscribers": 65400, "verified": false },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    },
+    {
+      "id": "00043",
+      "title": "30-Day Progression Plan",
+      "description": "A four-week plan with daily drills, rest days and a simple way to track progress at home.",
+      "category": "Tutorial",
+      "tags": ["tutorial", "plan", "practice", "progress"],
+      "duration": 623,
+      "publishedAt": "2026-10-18",
+      "views": 76400,
+      "likes": 6890,
+      "poster": null,
+      "sources": [],
+      "captions": [],
+      "chapters": [
+        { "time": 0, "title": "How the plan works" },
+        { "time": 92, "title": "Week 1: balance" },
+        { "time": 214, "title": "Week 2: rolling" },
+        { "time": 352, "title": "Week 3: tricks" },
+        { "time": 486, "title": "Week 4: lines" }
+      ],
+      "author": { "name": "Deck School", "subscribers": 213000, "verified": true },
+      "featured": false,
+      "comments": [],
+      "hidden": false
+    }
+  ]
+}
