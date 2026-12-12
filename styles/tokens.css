@@ -1,0 +1,125 @@
+/* ============================================================
+   tokens.css — design tokens (colors, type, space, radii, motion)
+   This is the only file where raw color values belong.
+   ============================================================ */
+
+:root {
+  color-scheme: dark;
+
+  /* Brand */
+  --brand: #7c5cff;
+  --brand-strong: #6a45ff;
+  --brand-soft: rgba(124, 92, 255, 0.16);
+  --accent: #22d3ee;
+  --accent-soft: rgba(34, 211, 238, 0.15);
+  --like: #ff5c8a;
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --danger: #f87171;
+
+  /* Surfaces */
+  --bg: #0f0e17;
+  --bg-soft: #15131f;
+  --surface: #1b1828;
+  --surface-2: #232030;
+  --surface-3: #2c2839;
+  --line: #332e44;
+  --line-soft: rgba(255, 255, 255, 0.07);
+  --overlay: rgba(9, 8, 15, 0.72);
+  --glass: rgba(20, 18, 30, 0.82);
+
+  /* Text */
+  --text: #f4f2fb;
+  --text-soft: #cfc9e0;
+  --muted: #a09bb5;
+  --muted-2: #7c7791;
+
+  /* Type */
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --fs-xs: 0.72rem;
+  --fs-sm: 0.8rem;
+  --fs-base: 0.92rem;
+  --fs-md: 1.05rem;
+  --fs-lg: 1.3rem;
+  --fs-xl: 1.7rem;
+  --fs-2xl: clamp(1.9rem, 1.3rem + 2vw, 2.9rem);
+
+  /* Space */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 22px;
+  --sp-6: 30px;
+  --sp-7: 44px;
+
+  /* Radii */
+  --r-xs: 6px;
+  --r-sm: 9px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-pill: 999px;
+
+  /* Shadow */
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.32);
+  --shadow: 0 16px 44px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 30px 80px rgba(0, 0, 0, 0.55);
+  --ring: 0 0 0 3px var(--brand-soft);
+
+  /* Layout */
+  --topbar-h: 62px;
+  --sidebar-w: 250px;
+  --page-max: 1560px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --fast: 0.14s;
+  --normal: 0.24s;
+
+  /* Layers */
+  --z-mini: 60;
+  --z-sidebar: 70;
+  --z-theater: 80;
+  --z-banner: 90;
+  --z-palette: 100;
+  --z-modal: 110;
+  --z-toast: 120;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --brand: #6244e0;
+  --brand-strong: #5232d6;
+  --brand-soft: rgba(98, 68, 224, 0.12);
+  --accent: #0e9fb8;
+  --accent-soft: rgba(14, 159, 184, 0.12);
+  --like: #e5406d;
+  --ok: #0f9d63;
+  --warn: #b7791f;
+  --danger: #dc2626;
+
+  --bg: #f6f6fb;
+  --bg-soft: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f1f0f8;
+  --surface-3: #e7e5f2;
+  --line: #dddaea;
+  --line-soft: rgba(15, 14, 23, 0.08);
+  --overlay: rgba(23, 21, 34, 0.42);
+  --glass: rgba(255, 255, 255, 0.88);
+
+  --text: #17152a;
+  --text-soft: #35315a;
+  --muted: #615c7d;
+  --muted-2: #7d7899;
+
+  --shadow-sm: 0 3px 10px rgba(23, 21, 42, 0.08);
+  --shadow: 0 14px 34px rgba(23, 21, 42, 0.12);
+  --shadow-lg: 0 26px 60px rgba(23, 21, 42, 0.18);
+}
