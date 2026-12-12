@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "VideoHub [ Gallery + Player ]",
+  "short_name": "VideoHub",
+  "description": "A fast, installable video gallery and player. Browse, search, build playlists and watch offline.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0f0e17",
+  "theme_color": "#0f0e17",
+  "categories": ["video", "entertainment", "education"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse videos",
+      "short_name": "Browse",
+      "url": "./#/home",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Continue watching",
+      "short_name": "Continue",
+      "url": "./#/continue",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Watch later",
+      "short_name": "Watch later",
+      "url": "./#/saved",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
