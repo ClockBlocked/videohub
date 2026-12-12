@@ -1,0 +1,148 @@
+/* ============================================================
+   pages.css — view-specific blocks (playlists, offline, history,
+               about, stats cards)
+   ============================================================ */
+
+/* Playlist cards row */
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--sp-4);
+}
+.playlist-card {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  text-align: left;
+  transition: border-color var(--fast) var(--ease), transform var(--fast) var(--ease);
+}
+.playlist-card:hover { border-color: var(--brand); transform: translateY(-2px); }
+.playlist-cover {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 2px;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--surface-3);
+}
+.playlist-cover i {
+  background: linear-gradient(140deg, hsl(var(--h, 260) 60% 42%), hsl(calc(var(--h, 260) + 40) 62% 30%));
+}
+.playlist-cover .playlist-empty-cover {
+  grid-column: 1 / -1;
+  display: grid;
+  place-items: center;
+  color: var(--muted-2);
+}
+.playlist-name { font-weight: 650; display: flex; align-items: center; gap: 8px; }
+.playlist-name .icon { width: 15px; height: 15px; color: var(--muted); }
+.playlist-meta { font-size: var(--fs-sm); color: var(--muted); }
+
+/* Playlist picker rows */
+.pick-list { display: grid; gap: 4px; }
+.pick-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: var(--r-sm);
+  text-align: left;
+  font-size: var(--fs-base);
+  color: var(--text-soft);
+}
+.pick-row:hover { background: var(--surface-2); color: var(--text); }
+.pick-row.is-on { background: var(--brand-soft); color: var(--text); }
+.pick-row .icon { color: var(--muted); }
+.pick-row .pick-count { margin-left: auto; font-size: var(--fs-xs); color: var(--muted-2); }
+
+/* Offline rows */
+.offline-list { display: grid; gap: 8px; }
+.offline-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-soft);
+  background: var(--surface);
+}
+.offline-row .icon { color: var(--ok); }
+.offline-row strong { display: block; font-size: var(--fs-sm); font-weight: 600; }
+.offline-row small { color: var(--muted-2); font-size: var(--fs-xs); }
+.offline-row .btn { margin-left: auto; }
+
+/* Progress bar (offline download) */
+.progress-line {
+  height: 5px;
+  border-radius: var(--r-pill);
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.progress-line span { display: block; height: 100%; width: 0; background: var(--brand); transition: width 0.2s linear; }
+
+/* Stats summary blocks */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--sp-3);
+}
+.summary-cell {
+  padding: 14px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.summary-cell dt {
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted-2);
+}
+.summary-cell dd {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* About */
+.about-brand { display: flex; align-items: center; gap: 12px; }
+.about-brand .brand-mark { width: 44px; height: 44px; border-radius: 13px; }
+.about-list { display: grid; gap: 8px; font-size: var(--fs-sm); color: var(--text-soft); }
+.about-list li { display: flex; gap: 8px; }
+.about-list .icon { width: 15px; height: 15px; color: var(--ok); margin-top: 3px; }
+
+/* History groups */
+.history-day { display: grid; gap: 8px; margin-bottom: var(--sp-5); }
+.history-day h2 {
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted-2);
+}
+.history-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: var(--r-sm);
+  transition: background var(--fast) var(--ease);
+}
+.history-row:hover { background: var(--surface); }
+.history-row .mini-thumb { width: 108px; }
+.history-row .history-text { min-width: 0; display: grid; gap: 2px; }
+.history-row .history-text strong {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.history-row time { font-size: var(--fs-xs); color: var(--muted-2); }
+.history-row .icon-btn { margin-left: auto; }

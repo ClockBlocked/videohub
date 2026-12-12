@@ -1,0 +1,125 @@
+/* ============================================================
+   responsive.css — breakpoints, safe areas, print
+   Order matters: desktop rules live above, this file adapts down.
+   ============================================================ */
+
+@media (max-width: 1180px) {
+  .theater-body { grid-template-columns: minmax(0, 1fr) 290px; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-art { min-height: 180px; }
+}
+
+@media (max-width: 980px) {
+  :root { --sidebar-w: 232px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .theater-body { grid-template-columns: minmax(0, 1fr); }
+  .watch-side {
+    border-top: 1px solid var(--line-soft);
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .watch-side > .side-block { flex: 1; min-width: 0; }
+  .stage { max-height: 52vh; }
+}
+
+@media (max-width: 820px) {
+  .topbar-menu { display: inline-grid; }
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .sidebar {
+    position: fixed;
+    inset: calc(var(--topbar-h) + var(--safe-top)) auto 0 0;
+    z-index: var(--z-sidebar);
+    width: min(300px, 84vw);
+    height: auto;
+    padding: var(--sp-4) var(--sp-3) calc(var(--sp-5) + var(--safe-bottom));
+    background: var(--bg-soft);
+    border-right: 1px solid var(--line);
+    box-shadow: var(--shadow-lg);
+    transform: translateX(-104%);
+    transition: transform var(--normal) var(--ease);
+  }
+  .sidebar.is-open { transform: none; }
+  .main { padding: var(--sp-4) var(--sp-4) var(--sp-6); }
+  .hero { padding: var(--sp-4); }
+  .hero h2 { font-size: var(--fs-xl); }
+  .search { max-width: none; }
+  .mini { width: 280px; }
+  .theater { padding: 0; }
+  .theater-shell {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    border-radius: 0;
+    border: 0;
+  }
+  .watch-main { padding: var(--sp-3); }
+  .stage { max-height: 44vh; border-radius: 0; margin: -12px -12px 0; width: calc(100% + 24px); }
+  .grid.is-list .card { grid-template-columns: 150px minmax(0, 1fr); }
+}
+
+@media (max-width: 640px) {
+  :root { --topbar-h: 56px; }
+  .brand-text { display: none; }
+  .topbar { gap: 6px; padding-inline: calc(var(--sp-3) + var(--safe-left)) calc(var(--sp-3) + var(--safe-right)); }
+  .btn-install span { display: none; }
+  .btn-install { width: 38px; padding: 0; }
+
+  .grid { grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 10px; }
+  .card { padding: 5px; }
+  .card-title { font-size: var(--fs-sm); }
+  .card-more { opacity: 1; }
+  .hero { gap: var(--sp-3); }
+  .hero-art { min-height: 150px; }
+  .hero-desc { font-size: var(--fs-sm); }
+
+  .collection-head { margin-top: var(--sp-4); }
+  .toolbar { gap: 6px; }
+
+  .theater-tools .icon-btn:first-child { display: none; }
+  .watch-main { gap: var(--sp-3); }
+  .watch-meta h1 { font-size: var(--fs-md); }
+  .watch-actions { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; padding-bottom: 2px; }
+  .watch-actions::-webkit-scrollbar { display: none; }
+  .watch-side { flex-direction: column; }
+  .watch-side > .side-block { width: 100%; }
+  .control-row .icon-btn { width: 32px; height: 32px; }
+  .volume .range { display: none; }
+  .time { margin-left: 2px; }
+  #snapshotBtn, #statsBtn, #abBtn, #loopBtn { display: none; }
+  .mini { width: calc(100vw - 36px); right: 18px; }
+
+  .modal { border-radius: var(--r-md); }
+  .modal-body { padding: 14px; }
+  .banner { width: calc(100vw - 24px); justify-content: center; }
+  .grid.is-list .card { grid-template-columns: 120px minmax(0, 1fr); }
+  .history-row .mini-thumb { width: 84px; }
+  .upnext-toast { right: 12px; bottom: 12px; }
+}
+
+@media (max-width: 420px) {
+  .grid { grid-template-columns: 1fr; }
+  .grid.is-list .card { grid-template-columns: 104px minmax(0, 1fr); }
+  .hero-actions .btn span { display: none; }
+}
+
+/* Landscape phones: keep the stage visible */
+@media (max-height: 520px) and (orientation: landscape) {
+  .stage { max-height: 100%; }
+  .theater-top { padding: 6px 10px; }
+  .controls { padding: 6px 10px; }
+  .watch-meta, .tabs, .watch-side { display: none; }
+}
+
+/* Wider screens get a bigger player */
+@media (min-width: 1500px) {
+  .theater-body { grid-template-columns: minmax(0, 1fr) 360px; }
+  .stage { max-height: 68vh; }
+}
+
+@media print {
+  .topbar, .sidebar, .controls, .mini, .banner, .scroll-top,
+  .toast-stack, .watch-side, .palette, .ctx-menu, .modal-root { display: none !important; }
+  body { background: #fff; color: #000; }
+  .theater { position: static; background: none; padding: 0; }
+  .theater-shell { box-shadow: none; border: 0; }
+}
